@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mystery Code Menu</title>
+  <link rel="stylesheet" href="./CSS/Q17.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">Mystery Code</div>
+    <button class="menu-btn" onclick="toggleMenu()">Menu</button>
+    <nav class="nav-links">
+      <a href="#">Home</a>
+      <a href="#">About Us</a>
+      <a href="#">Service</a>
+      <a href="#">Portfolio</a>
+      <a href="#">Blog</a>
+      <a href="#">Contact Us</a>
+    </nav>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="mobile-box">
+      <div class="mobile-logo">Mystery Code</div>
+      <a href="#">Home</a>
+      <a href="#">About Us</a>
+      <a href="#">Service</a>
+      <a href="#">Portfolio</a>
+      <a href="#">Blog</a>
+      <a href="#">Contact Us</a>
+    </div>
+  </div>
+
+  <script>
+    function toggleMenu() {
+      const menu = document.getElementById('mobileMenu');
+      menu.classList.toggle('show');
+    }
+  </script>
+
+</body>
+</html>

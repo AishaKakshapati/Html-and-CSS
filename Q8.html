@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Image Map Example</title>
+</head>
+<body>
+
+<h2>Image Map Example with Shapes</h2>
+<h3>Click on any shapes for different links</h3>
+
+<!-- Image using map -->
+<img src="./Images/Img.png" alt="Image Map Example" usemap="#shapemap" width="800" height="500">
+
+<!-- Image Map Definition -->
+<map name="shapemap">
+
+  <!-- Rectangle area -->
+  <area shape="rect" coords="27,140,250,340" href="https://www.youtube.com/" alt="Rectangle" >
+
+  <!-- Circle area -->
+  <area shape="circle" coords="440,280,100" href="https://www.linkedin.com" alt="Circle">
+
+  <!-- Polygon area (triangle) -->
+  <area shape="poly" coords="650,150,750,380,540,380" href="https://www.pinterest.com/" alt="Polygon">
+
+</map>
+</body>
+</html>
